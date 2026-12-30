@@ -1,0 +1,41 @@
+EN
+@General
+Twenty One is a turn-based card game for two players: 
+you and an AI opponent/another opponent.
+The two of you sit at opposite ends of a saw, 
+and every round one of you pushes it closer to the other.
+Lose enough rounds and the saw reaches you.
+The goal is simple: don't let that happen.
+
+Each round plays out like a hand of blackjack.
+You and your opponent are each dealt cards, 
+and you take turns deciding whether to draw another card or stop.
+Whoever ends up closer to the target number, without going over, 
+wins the round and pushes the saw toward their opponent.
+The game ends when the saw reaches a player's position.
+What makes it more than just blackjack are trump cards:
+cards you can collect and use on your turn to change the rules, 
+disrupt your opponent, or give yourself an advantage.
+Managing these well and using them correctly can change the outcome of a round.
+
+DE
+@Allgemein
+Twenty One ist ein rundenbasiertes Kartenspiel für zwei Spieler: 
+dich und einen KI-Gegner/anderen Spieler.
+Ihr sitzt euch an den gegenüberliegenden Enden einer Säge gegenüber,
+und in jeder Runde schiebt einer von euch sie näher zum anderen.
+Verlierst du genug Runden, erreicht die Säge dich.
+Das Ziel ist einfach: Lass das nicht passieren.
+
+Jede Runde verläuft wie eine Runde Blackjack.
+Du und dein Gegner erhaltet jeweils Karten,
+und ihr entscheidet abwechselnd,
+ob ihr eine weitere Karte zieht oder stoppt.
+Wer am Ende näher an der Zielzahl ist, ohne sie zu überschreiten,
+gewinnt die Runde und schiebt die Säge in Richtung des Gegners.
+Das Spiel endet, wenn die Säge die Position eines Spielers erreicht.
+Was das Spiel von gewöhnlichem Blackjack unterscheidet, sind Trumpfkarten:
+Karten, die du sammeln und in deinem Zug einsetzen kannst,
+um die Regeln zu verändern, 
+deinen Gegner zu stören oder dir einen Vorteil zu verschaffen.
+Der geschickte Umgang mit ihnen und ihr richtiger Einsatz können den Ausgang einer Runde entscheidend beeinflussen.

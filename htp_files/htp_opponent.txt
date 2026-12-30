@@ -1,0 +1,142 @@
+EN
+@How it thinks
+Your opponent isn't just picking randomly. 
+Each turn it evaluates two scores, 
+one for hitting and one for passing, 
+and chooses whichever is higher. 
+The hit score is based on how safe it is to draw 
+(how many available cards won't cause a bust), 
+how far it is from the goal, 
+and how likely it thinks you are to keep drawing. 
+The pass score rewards being ahead of you and being close to the goal already.
+
+@Emotions and levels
+The opponent has an internal emotional state that shifts 
+throughout the game based on what's happening. 
+It tracks a level from 0.0 to 2.0 which determines its emotion:
+
+$Desperate (below 0.4): 
+cautious, rarely hits, values safety above all.
+$Anxious (0.4–0.8): 
+hesitant, needs strong odds before hitting.
+$Neutral (0.8–1.4): 
+balanced play.
+$Confident (1.4–1.8): 
+willing to take risks, plays aggressively with trumps.
+$Overconfident (above 1.8): 
+reckless, hits in dangerous situations, raises bets.
+
+The level shifts based on events. 
+Falling behind you in a round makes it more anxious. 
+Pulling ahead makes it more confident. 
+Seeing few cards remaining in the deck causes panic. 
+Getting close to its own position on the saw creates urgency. 
+Winning several rounds in a row builds confidence, 
+losing several in a row causes despair. 
+The level drifts gradually toward a target rather than snapping instantly, 
+so emotions carry momentum.
+You can hear these emotions in its dialogue, 
+an overconfident opponent will say things like 
+"Sure." or "Obviously." 
+A desperate one says 
+"No choice." or "I give up hitting." 
+Pay attention.
+
+@Trump choices
+The opponent evaluates each trump in its hand and 
+scores it based on the current situation and its emotion. 
+An anxious opponent strongly values Bless and Shield. 
+An overconfident one is more likely to use Bloodshed or raise the bet. 
+When it's losing it favours defensive options, 
+when it's ahead it reaches for tools that increase pressure on you.
+
+@What it can't see
+The opponent plays fair, 
+it can only see your visible card total, 
+not the value of your hidden card. 
+Its decisions about whether you're likely to keep hitting 
+are based purely on your visible total relative to the goal. 
+If your hidden card is large and your visible total looks safe, 
+it may not realise you're already close to busting.
+
+DE
+@Wie er denkt
+Dein Gegner handelt nicht zufällig.
+In jedem Zug bewertet er zwei Werte:
+einen fürs Ziehen und einen fürs Passen,
+und entscheidet sich für den höheren.
+Der Ziehen-Wert hängt davon ab, 
+wie sicher es ist, 
+eine Karte zu ziehen
+(wie viele mögliche Karten keinen Bust verursachen),
+wie weit er vom Ziel entfernt ist
+und wie wahrscheinlich er es einschätzt, dass du weiterziehst.
+Der Passen-Wert wird höher, 
+wenn er vor dir liegt und bereits nah am Ziel ist.
+
+@Emotionen und Zustände
+Der Gegner besitzt einen internen emotionalen Zustand, 
+der sich im Verlauf des Spiels verändert.
+Er bewegt sich auf einer Skala von 0,0 bis 2,0, 
+die seine aktuelle Stimmung bestimmt:
+
+$Verzweifelt (unter 0,4):
+vorsichtig, zieht selten, Sicherheit hat oberste Priorität.
+
+$Ängstlich (0,4–0,8):
+zögerlich, benötigt sehr gute Chancen, um zu ziehen.
+
+$Neutral (0,8–1,4):
+ausgeglichenes Spiel.
+
+$Selbstbewusst (1,4–1,8):
+geht eher Risiken ein, setzt Trümpfe aggressiv ein.
+
+$Überheblich (über 1,8):
+leichtsinnig, zieht auch in gefährlichen Situationen, erhöht Einsätze.
+
+Dieser Wert verändert sich durch Ereignisse im Spiel.
+Wenn er in einer Runde hinter dir liegt, 
+wird er ängstlicher.
+Wenn er vorne liegt, 
+wird er selbstbewusster.
+Wenn nur noch wenige Karten im Deck sind, 
+gerät er in Panik.
+Wenn sich die Säge seiner Position nähert, 
+entsteht Druck.
+Mehrere gewonnene Runden hintereinander steigern sein Selbstvertrauen,
+mehrere verlorene führen zu Verzweiflung.
+Der Wert verändert sich dabei allmählich in Richtung eines Zielwerts,
+anstatt sofort zu springen,
+Emotionen haben also eine gewisse Trägheit.
+Du kannst diese Stimmung auch in seinem Verhalten erkennen:
+Ein überheblicher Gegner sagt Dinge wie
+„Leicht.“ oder „Offensichtlich.“
+Ein verzweifelter eher
+„Keine Wahl.“ oder „Ich höre auf zu ziehen.“
+Achte darauf.
+
+@Trumpf-Entscheidungen
+Der Gegner bewertet jede Trumpfkarte in seiner Hand
+und vergibt je nach Spielsituation und emotionalem Zustand eine Punktzahl.
+Ein ängstlicher Gegner schätzt Karten wie Bless und Shield besonders hoch ein.
+Ein überheblicher nutzt eher Bloodshed oder erhöht den Einsatz.
+Wenn er im Rückstand ist, 
+bevorzugt er defensive Optionen,
+wenn er vorne liegt, 
+greift er zu Mitteln, 
+die dich stärker unter Druck setzen.
+
+@Was er nicht sehen kann
+Der Gegner spielt fair:
+Er sieht nur deine sichtbare Kartensumme,
+nicht den Wert deiner verdeckten Karte.
+Seine Einschätzung, ob du weiterziehst, 
+basiert ausschließlich
+auf deiner sichtbaren Summe im Verhältnis zum Ziel.
+Wenn deine verdeckte Karte hoch ist und 
+deine sichtbare Summe sicher aussieht,
+kann es sein, 
+dass er nicht merkt, 
+dass du bereits nahe am Bust bist.
+

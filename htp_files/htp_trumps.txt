@@ -1,0 +1,56 @@
+EN
+@What they are
+Trump cards are one-use special abilities that can shift the odds of a round significantly.
+You can hold multiple trump cards at once, and you choose when to use them.
+Some have immediate effects.
+Others become active,
+meaning they stay in play for the rest of the round and may trigger later automatically.
+
+@How to get them
+You start with a number of trump cards at the beginning of each round,
+none in round 1, one each in round 2, two each from round 3 onwards.
+You can also draw additional trumps during a round by hitting:
+every time you receive a card there is roughly a 1-in-3 chance of also drawing a trump.
+
+@Using a trump
+Select option 4 on your turn to open your trump hand.
+You'll see a numbered list of your current trumps with descriptions.
+Type the number of the one you want to use.
+Using a trump does not consume your turn, you can still hit or pass afterward.
+However, using a trump resets the pass counter, so if both players had just passed,
+using a trump means the round won't end until both pass again.
+
+@Active trumps
+When you use a trump marked as active, it doesn't disappear immediately,
+it sits in the active trump pile and has an ongoing effect.
+These trumps can be destroyed and their effect gets removed.
+Destroy, Reincarnation, Go-For Trumps and Bloodshed specifically target the active trump pile.
+
+DE
+@Was sie sind
+Trumpfkarten sind einmalig einsetzbare Spezialfähigkeiten, die den Ausgang einer Runde erheblich beeinflussen können.
+Du kannst mehrere Trumpfkarten gleichzeitig besitzen und entscheidest selbst, wann du sie einsetzt.
+Einige haben sofortige Effekte.
+Andere werden aktiv,
+das heißt, sie bleiben für den Rest der Runde im Spiel und können später automatisch ausgelöst werden.
+
+@Wie man sie bekommt
+Zu Beginn jeder Runde startest du mit einer bestimmten Anzahl an Trumpfkarten:
+keine in Runde 1, eine in Runde 2 und ab Runde 3 jeweils zwei.
+Du kannst während einer Runde auch zusätzliche Trümpfe erhalten, indem du Karten ziehst:
+Jedes Mal, wenn du eine Karte bekommst, besteht ungefähr eine 1-zu-3-Chance, zusätzlich eine Trumpfkarte zu ziehen.
+
+@Einen Trumpf benutzen
+Wähle in deinem Zug Option 4, um deine Trumpfhand zu öffnen.
+Du siehst eine nummerierte Liste deiner aktuellen Trümpfe mit Beschreibungen.
+Gib die Nummer des Trumpfs ein, den du verwenden möchtest.
+Das Verwenden eines Trumpfs beendet deinen Zug nicht, du kannst danach weiterhin ziehen oder passen.
+Allerdings setzt das Ausspielen eines Trumpfs den Pass-Zähler zurück.
+Wenn also beide Spieler gerade gepasst haben, sorgt ein gespielter Trumpf dafür,
+dass die Runde erst endet, wenn beide erneut passen.
+
+@Aktive Trümpfe
+Wenn du einen als aktiv gekennzeichneten Trumpf spielst, verschwindet er nicht sofort,
+sondern bleibt im Stapel der aktiven Trümpfe und entfaltet eine anhaltende Wirkung.
+Diese Trümpfe können zerstört werden, wodurch ihr Effekt aufgehoben wird.
+Die Effekte Destroy, Reincarnation, Go-For Trümpfe und Bloodshed zielen speziell auf den Stapel aktiver Trümpfe ab.

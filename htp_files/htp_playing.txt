@@ -1,0 +1,183 @@
+EN
+@The Saw and Positions
+The saw starts at position 8, 
+between your position (0) 
+and the opponent's position (16).
+When you win a round, the saw moves toward your opponent.
+When you lose, it moves toward you.
+If it ever reaches your position, you lose the game.
+
+@The Goal
+Each round has a target number called the goal, 
+which starts at 21.
+You and your opponent are each trying to get your card total as close to 21 as possible, 
+without going over.
+Whoever is closer wins.
+If you go over the goal, you bust and automatically lose the round, 
+unless your opponent busts too.
+The goal can change mid-round if a trump card is played.
+It can be shifted to 17, 24, or 27.
+When this happens, 
+both players are now aiming for the new number instead.
+
+@The Bet
+Every round has a bet, 
+which determines how far the saw moves when someone wins.
+In round 1 the bet is 1, in round 2 it's 2, 
+and so on, capping at higher values over time.
+A trump card can also raise or lower the bet during a round.
+Winning a high-bet round pushes the saw much further, but so does losing one.
+
+@Your turn
+On your turn you have four options:
+
+$1. Hit:
+draw one more card from the deck. 
+Your card total goes up. 
+If it exceeds the goal, you bust.
+
+$2. Pass:
+stop drawing. 
+You lock in your current total and hand the turn to your opponent.
+
+$3. Info:
+review the current state of the game: 
+both players' cards,
+the goal, the bet, the saw position, 
+and any active trumps.
+
+$4. Trumps:
+open your hand of trump cards and use one.
+This does not end your turn, you can still hit or pass afterward.
+
+$5. Glance:
+glance at your opponent.
+This can return the current emotional state of your opponent, if successful. 
+
+The round ends when both players pass consecutively without anyone hitting or using a trump in between.
+At that point, totals are compared and the winner is determined.
+
+@Cards and the 11
+The deck contains cards numbered 1 through 11.
+Card 11 behaves like an ace, 
+if drawing it would push your total over the goal,
+it automatically counts as 1 instead of 11.
+This means drawing an 11 is never an automatic bust,
+but it also means it may not add as much as you expect.
+Your first card each round is dealt face-down, 
+hidden from your opponent.
+They can see how many cards you have and your visible total, 
+but not your hidden card.
+The same applies to them, 
+you can see their visible cards but not the hidden one.
+Keep this in mind when deciding whether to hit or pass.
+
+@Winning the Round
+After both players pass, totals are revealed.
+The player whose total is closer to the goal wins.
+The saw then moves by the current bet in the winner's direction.
+If both players bust or tie exactly, 
+neither player wins and the saw doesn't move.
+
+DE
+@Die Säge und die Positionen
+Die Säge startet auf Position 8, 
+zwischen deiner Position (0) 
+und der deines Gegners (16).
+Wenn du eine Runde gewinnst, 
+bewegt sich die Säge in Richtung deines Gegners.
+Wenn du verlierst, 
+bewegt sie sich auf dich zu.
+Erreicht sie deine Position, 
+verlierst du das Spiel.
+
+@Das Ziel
+Jede Runde hat eine Zielzahl, 
+die zu Beginn bei 21 liegt.
+Du und dein Gegner versucht jeweils, 
+mit euren Karten so nah wie möglich an 21 zu kommen, 
+ohne sie zu überschreiten.
+Wer näher dran ist, gewinnt.
+Wenn du die Zielzahl überschreitest,
+gehst du „bust“ und verlierst die Runde automatisch, 
+es sei denn, dein Gegner geht ebenfalls bust.
+Die Zielzahl kann sich während einer Runde durch eine Trumpfkarte ändern.
+Sie kann auf 17, 24 oder 27 verschoben werden.
+In diesem Fall zielen beide Spieler auf die neue Zahl.
+
+@Der Einsatz
+Jede Runde hat einen Einsatz, der bestimmt, 
+wie weit sich die Säge bei einem Sieg bewegt.
+In Runde 1 beträgt der Einsatz 1, 
+in Runde 2 beträgt er 2 und so weiter, 
+wobei er mit der Zeit höhere Werte erreicht.
+Eine Trumpfkarte kann den Einsatz während einer Runde ebenfalls erhöhen oder verringern.
+Gewinnt man eine Runde mit hohem Einsatz, 
+bewegt sich die Säge deutlich weiter, 
+aber beim Verlieren gilt das genauso.
+
+@Dein Zug
+In deinem Zug hast du vier Optionen:
+
+$1. Ziehen (Hit):
+Ziehe eine weitere Karte vom Stapel. 
+Deine Gesamtsumme steigt. 
+Überschreitest du das Ziel, 
+gehst du bust.
+
+$2. Passen (Pass):
+Höre auf zu ziehen. 
+Deine aktuelle Summe wird festgelegt und dein Gegner ist am Zug.
+
+$3. Info:
+Sieh dir den aktuellen Spielstand an: 
+die Karten beider Spieler,
+die Zielzahl, 
+den Einsatz, 
+die Position der Säge 
+und alle aktiven Trümpfe.
+
+$4. Trümpfe (Trumps):
+Öffne deine Hand mit Trumpfkarten und spiele eine aus.
+Dadurch endet dein Zug nicht,
+du kannst danach weiterhin ziehen oder passen.
+
+$5. Blick (Glance):
+Blicke deinen Gegner kurz an.
+Damit kannst du herausfinden,
+wie er sich fühlt,
+falls du erfolgreich bist.
+
+Die Runde endet, 
+wenn beide Spieler nacheinander passen,
+ohne dass dazwischen jemand eine Karte zieht oder einen Trumpf spielt.
+Dann werden die Summen verglichen und der Gewinner ermittelt.
+
+@Karten und die 11
+Das Deck enthält Karten mit den Werten 1 bis 11.
+Die 11 verhält sich wie ein Ass: 
+Wenn das Ziehen dieser Karte deine Summe über das Ziel bringen würde,
+zählt sie automatisch als 1 statt als 11.
+Das bedeutet, 
+dass eine 11 dich nie direkt zum bust bringt,
+aber sie kann auch weniger wert sein,
+als du erwartest.
+Deine erste Karte in jeder Runde wird verdeckt ausgeteilt und ist für deinen Gegner nicht sichtbar.
+Er kann sehen, 
+wie viele Karten du hast und deine sichtbare Summe, 
+aber nicht deine verdeckte Karte.
+Dasselbe gilt für ihn: 
+Du siehst seine offenen Karten, 
+aber nicht die verdeckte.
+Behalte das im Hinterkopf, 
+wenn du entscheidest, 
+ob du ziehen oder passen solltest.
+
+@Die Runde gewinnen
+Nachdem beide Spieler gepasst haben, 
+werden die Summen aufgedeckt.
+Der Spieler, 
+dessen Summe näher an der Zielzahl liegt, gewinnt.
+Die Säge bewegt sich anschließend entsprechend dem aktuellen Einsatz in Richtung des Gewinners.
+Wenn beide Spieler bust gehen oder exakt gleichauf liegen, 
+gewinnt niemand und die Säge bewegt sich nicht.

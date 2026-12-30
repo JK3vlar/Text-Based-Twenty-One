@@ -1,0 +1,163 @@
+EN
+Here are all Trump cards and their effects explained:
+
+@Add Number Trumps
+$2-Card:
+Gives you a 2-Card if it's available.
+
+$3-Card:
+Gives you a 3-Card if it's available.
+
+$4-Card:
+Gives you a 4-Card if it's available.
+
+$5-Card:
+Gives you a 5-Card if it's available.
+
+$6-Card:
+Gives you a 6-Card if it's available.
+
+$7-Card:
+Gives you a 7-Card if it's available.
+
+@Go For Trumps
+$Go for 17:
+Changes the Goal to 17.
+
+$Go for 24:
+Changes the Goal to 24.
+
+$Go for 27:
+Changes the Goal to 27.
+
+@Bet Trumps
+$Once-Up
+Raises the bet by 1.
+
+$Twice-Up
+Raises the bet by 2.
+
+$Shield
+Lowers the bet by 1.
+
+$Shield+
+Lowers the bet by 2.
+
+$Bless
+Allows you to survive even if you lose the round in the following turn.
+
+$Bloodshed
+Allows you to destroy the most recently played Trump card and raise the bet by 1.
+
+$Destroy
+Allows you to destroy the most recently placed Trump card.
+
+$Reincarnation
+Allows you to destroy the most recently placed Trump card and draw a Trump card.
+
+@Deck Trumps
+$Hush
+Allows you to draw a hidden card.
+
+$Perfect Draw
+Allows you to draw the exact card necessary to reach the Goal if available.
+
+$Refresh
+Clear your deck and draw 2 new Cards.
+
+$Remove
+Remove the last card from your opponents deck.
+
+$Return
+Return the last card you drew from your deck.
+
+$Exchange
+Allows you to swap your most recent card with your opponents.
+
+$Disservice
+Force your opponent to draw a card.
+
+$Friendship
+Makes you and your opponent draw 2 Trump cards.
+
+DE
+Hier sind alle Trumpfkarten und ihre Effekte erklärt:
+
+@Karten hinzufügen (Add Number Trumps)
+$2-Karte:
+Gibt dir eine 2-Karte, falls verfügbar.
+
+$3-Karte:
+Gibt dir eine 3-Karte, falls verfügbar.
+
+$4-Karte:
+Gibt dir eine 4-Karte, falls verfügbar.
+
+$5-Karte:
+Gibt dir eine 5-Karte, falls verfügbar.
+
+$6-Karte:
+Gibt dir eine 6-Karte, falls verfügbar.
+
+$7-Karte:
+Gibt dir eine 7-Karte, falls verfügbar.
+
+@Ziel ändern (Go For Trumps)
+$Auf 17 gehen:
+Ändert das Ziel auf 17.
+
+$Auf 24 gehen:
+Ändert das Ziel auf 24.
+
+$Auf 27 gehen:
+Ändert das Ziel auf 27.
+
+@Einsatz-Trümpfe (Bet Trumps)
+$Einmal erhöhen (Once-Up):
+Erhöht den Einsatz um 1.
+
+$Zweimal erhöhen (Twice-Up):
+Erhöht den Einsatz um 2.
+
+$Schild (Shield):
+Verringert den Einsatz um 1.
+
+$Schild+ (Shield+):
+Verringert den Einsatz um 2.
+
+$Segen (Bless):
+Erlaubt dir, die nächste Runde zu überleben, selbst wenn du sie verlierst.
+
+$Blutbad (Bloodshed):
+Zerstört die zuletzt gespielte Trumpfkarte und erhöht den Einsatz um 1.
+
+$Zerstören (Destroy):
+Zerstört die zuletzt gespielte Trumpfkarte.
+
+$Wiedergeburt (Reincarnation):
+Zerstört die zuletzt gespielte Trumpfkarte und lässt dich eine neue Trumpfkarte ziehen.
+
+@Deck-Trümpfe (Deck Trumps)
+$Stille (Hush):
+Erlaubt dir, eine verdeckte Karte zu ziehen.
+
+$Perfekter Zug (Perfect Draw):
+Gibt dir genau die Karte, die du brauchst, um das Ziel zu erreichen – falls verfügbar.
+
+$Erneuern (Refresh):
+Leert dein aktuelles Blatt und lässt dich 2 neue Karten ziehen.
+
+$Entfernen (Remove):
+Entfernt die zuletzt gezogene Karte deines Gegners.
+
+$Zurückgeben (Return):
+Legt die zuletzt gezogene Karte wieder aus deinem Blatt zurück.
+
+$Tauschen (Exchange):
+Erlaubt dir, deine zuletzt gezogene Karte mit der deines Gegners zu tauschen.
+
+$Nachteil (Disservice):
+Zwingt deinen Gegner, eine Karte zu ziehen.
+
+$Freundschaft (Friendship):
+Sorgt dafür, dass sowohl du als auch dein Gegner 2 Trumpfkarten ziehen.
